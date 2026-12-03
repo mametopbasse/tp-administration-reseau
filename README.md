@@ -2,7 +2,7 @@
 
 Rapport de TP du cours **Services Réseaux Avancés** (L3 GLSI, ESP/UCAD, 2026-2027), encadré par Dr GUEYE.
 
-**Binôme :** Mame Top BASSE et Aïcha DIOP
+**Binôme :** Mame Top BASSE et Aïcha DIOP pour la partie RDP
 
 ## Contenu
 
